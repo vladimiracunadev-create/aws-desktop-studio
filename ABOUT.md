@@ -7,7 +7,7 @@
 
 ## ✨ Descripción
 
-🧪 AWS Desktop Studio · ⚡ 15 integraciones de inventario + 20 tutoriales · AWS CLI, Electron y localhost · Implementación en desarrollo; no acceso universal · Windows 🪟
+🧪 Prototipo Electron local-first para explorar AWS desde Windows · 15 integraciones de inventario de solo lectura sobre 16 áreas + 20 tutoriales · identidad con AWS CLI v2 y STS, sin copiar credenciales · implementación en desarrollo, no acceso universal 🪟
 
 ## 🌐 Sitio
 
@@ -15,7 +15,7 @@ https://vladimiracunadev-create.github.io/aws-desktop-studio/
 
 ## 🏷️ Topics
 
-`aws` · `electron` · `windows` · `aws-cli` · `aws-sso` · `cloud` · `devsecops` · `desktop-app` · `learning` · `work-in-progress`
+`aws` · `aws-cli` · `aws-sso` · `aws-iam` · `aws-sts` · `iam-identity-center` · `cloud` · `cloud-inventory` · `finops` · `devsecops` · `electron` · `desktop-app` · `local-first` · `windows` · `nodejs` · `learning` · `work-in-progress`
 
 | Campo | Fuente de verdad |
 |---|---|
